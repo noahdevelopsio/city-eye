@@ -23,12 +23,13 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="text-center lg:text-left">
               <h1 className="text-4xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-                Individually Tailored
-                <span className="block text-blue-600">Ophthalmic Care</span>
+                Advanced Eye Care
+                <span className="block text-blue-600">Worldwide Excellence</span>
               </h1>
               <p className="text-xl text-gray-600 mb-8 max-w-2xl leading-relaxed">
-                Specialist eye care using modern techniques. Our experienced ophthalmologists provide
-                comprehensive eye care for cataracts, glaucoma, retina conditions, and general ophthalmology.
+                City Eye Specialists provides world-class ophthalmic care with convenient locations
+                in Auckland and Port Harcourt. Our experienced specialists offer comprehensive eye care
+                services using modern techniques and state-of-the-art equipment.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                 <Link
@@ -149,9 +150,9 @@ export default function Home() {
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">Why Choose City Eye Specialists?</h2>
+            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">Why Choose City Specialist Eye Clinic & Surgery?</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Auckland's premier ophthalmology practice committed to excellence in eye care
+              Port Harcourt's leading eye care center with 5-star Google reviews and 24/7 emergency services
             </p>
           </div>
 
@@ -259,22 +260,54 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">What Our Patients Say</h2>
-            <p className="text-xl text-gray-600">Trusted by Auckland families for exceptional eye care</p>
+            <p className="text-xl text-gray-600">Trusted by Port Harcourt community for exceptional eye care with 5-star Google reviews</p>
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">
             <div className="bg-gray-50 rounded-xl p-8 shadow-lg">
               <div className="flex items-center mb-4">
-                <div className="flex text-yellow-400">
-                  {"★".repeat(5)}
+                <div className="flex">
+                  {[...Array(5)].map((_, i) => (
+                    <svg key={i} className="h-5 w-5 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                      <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                    </svg>
+                  ))}
                 </div>
               </div>
               <p className="text-gray-700 italic mb-4 leading-relaxed">
-                "Dr Bennett performed my cataract surgery and the results were outstanding. The entire team was professional and caring throughout the process."
+                "Exceptional care at City Specialist Eye Clinic. The 24/7 emergency service saved my vision during a critical time. Highly recommend their expertise!"
               </p>
               <div className="flex items-center">
                 <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
-                  <span className="text-xl">👤</span>
+                  <svg className="h-6 w-6 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                  </svg>
+                </div>
+                <div>
+                  <p className="font-semibold text-gray-900">Emeka Johnson</p>
+                  <p className="text-gray-600 text-sm">Port Harcourt</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-gray-50 rounded-xl p-8 shadow-lg">
+              <div className="flex items-center mb-4">
+                <div className="flex">
+                  {[...Array(5)].map((_, i) => (
+                    <svg key={i} className="h-5 w-5 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                      <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                    </svg>
+                  ))}
+                </div>
+              </div>
+              <p className="text-gray-700 italic mb-4 leading-relaxed">
+                "Dr Bennett's cataract surgery gave me back my independence. The staff at Auckland City clinic were amazing and the follow-up care was excellent."
+              </p>
+              <div className="flex items-center">
+                <div className="w-12 h-12 bg-teal-100 rounded-full flex items-center justify-center mr-4">
+                  <svg className="h-6 w-6 text-teal-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                  </svg>
                 </div>
                 <div>
                   <p className="font-semibold text-gray-900">Sarah Thompson</p>
@@ -285,40 +318,26 @@ export default function Home() {
 
             <div className="bg-gray-50 rounded-xl p-8 shadow-lg">
               <div className="flex items-center mb-4">
-                <div className="flex text-yellow-400">
-                  {"★".repeat(5)}
+                <div className="flex">
+                  {[...Array(5)].map((_, i) => (
+                    <svg key={i} className="h-5 w-5 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                      <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                    </svg>
+                  ))}
                 </div>
               </div>
               <p className="text-gray-700 italic mb-4 leading-relaxed">
-                "Excellent glaucoma care from Dr Hart. The monitoring and treatment have been thorough and the staff is always helpful and responsive."
+                "The glaucoma treatment at Howick clinic is top-notch. Dr Hart's expertise and the advanced technology made all the difference in managing my condition."
               </p>
               <div className="flex items-center">
-                <div className="w-12 h-12 bg-teal-100 rounded-full flex items-center justify-center mr-4">
-                  <span className="text-xl">👤</span>
+                <div className="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mr-4">
+                  <svg className="h-6 w-6 text-purple-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                  </svg>
                 </div>
                 <div>
                   <p className="font-semibold text-gray-900">Michael Chen</p>
                   <p className="text-gray-600 text-sm">Howick</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="bg-gray-50 rounded-xl p-8 shadow-lg">
-              <div className="flex items-center mb-4">
-                <div className="flex text-yellow-400">
-                  {"★".repeat(5)}
-                </div>
-              </div>
-              <p className="text-gray-700 italic mb-4 leading-relaxed">
-                "Dr De Souza treated my retinal condition with great expertise. The care was exceptional and I'm grateful for the excellent outcome."
-              </p>
-              <div className="flex items-center">
-                <div className="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mr-4">
-                  <span className="text-xl">👤</span>
-                </div>
-                <div>
-                  <p className="font-semibold text-gray-900">Jennifer Wilson</p>
-                  <p className="text-gray-600 text-sm">Albany</p>
                 </div>
               </div>
             </div>
@@ -330,7 +349,7 @@ export default function Home() {
       <section className="py-12 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <p className="text-gray-600 mb-8">Trusted by leading healthcare providers across Auckland</p>
+            <p className="text-gray-600 mb-8">Trusted by leading healthcare providers across Auckland and Port Harcourt</p>
             <div className="flex flex-wrap justify-center items-center gap-8 opacity-80">
               <Image
                 src="/images/southern-cross.jpg"
@@ -344,6 +363,9 @@ export default function Home() {
               </div>
               <div className="bg-white px-6 py-3 rounded-lg shadow-sm border">
                 <span className="text-gray-700 font-medium">RANZCO Members</span>
+              </div>
+              <div className="bg-white px-6 py-3 rounded-lg shadow-sm border">
+                <span className="text-gray-700 font-medium">24/7 Emergency Care</span>
               </div>
               <Image
                 src="/images/oasis-surgical.jpg"
@@ -362,7 +384,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">Visit Us</h2>
-            <p className="text-xl text-gray-600">Convenient locations across Auckland for your eye care needs</p>
+            <p className="text-xl text-gray-600">Convenient locations across Auckland and Port Harcourt for your eye care needs</p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-8 mb-12">
@@ -379,8 +401,11 @@ export default function Home() {
               <div className="space-y-2 text-gray-600">
                 <p>Level 6, 82 Symonds Street</p>
                 <p>Auckland City 1010</p>
+                <p>New Zealand</p>
                 <div className="flex items-center mt-4">
-                  <span className="font-semibold mr-2">📞</span>
+                  <svg className="h-4 w-4 text-gray-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                  </svg>
                   <a href="tel:+6493076565" className="text-blue-600 hover:text-blue-800 font-medium">+64 9 307 6565</a>
                 </div>
               </div>
@@ -401,8 +426,39 @@ export default function Home() {
                 <p>211 Ormiston Road, Flat Bush</p>
                 <p>Auckland 2014 / 2019</p>
                 <div className="flex items-center mt-4">
-                  <span className="font-semibold mr-2">📞</span>
+                  <svg className="h-4 w-4 text-gray-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                  </svg>
                   <a href="tel:+6495344079" className="text-teal-600 hover:text-teal-800 font-medium">+64 9 534 4079</a>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-gradient-to-br from-green-50 to-emerald-50 rounded-xl p-8 shadow-lg md:col-span-2">
+              <div className="flex items-center mb-6">
+                <div className="w-12 h-12 bg-green-500 rounded-lg flex items-center justify-center mr-4">
+                  <MapPinIcon className="h-6 w-6 text-white" />
+                </div>
+                <div>
+                  <h3 className="text-2xl font-bold text-gray-900">City Specialist Eye Clinic & Surgery</h3>
+                  <p className="text-green-600 font-medium">Amadi, Port Harcourt - Open 24 Hours</p>
+                </div>
+              </div>
+              <div className="space-y-2 text-gray-600">
+                <p>Plot 133 LNG Road, Amadi-Ama Road</p>
+                <p>Nkpogu, Amadi, Port Harcourt</p>
+                <p>Rivers State, Nigeria</p>
+                <div className="flex items-center mt-4">
+                  <svg className="h-4 w-4 text-gray-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                  </svg>
+                  <a href="tel:+2348054920595" className="text-green-600 hover:text-green-800 font-medium">+234 805 492 0595</a>
+                </div>
+                <div className="flex items-center mt-2">
+                  <svg className="h-4 w-4 text-gray-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                  <span className="text-green-600 font-medium">Open 24 Hours - Emergency Services Available</span>
                 </div>
               </div>
             </div>
@@ -424,7 +480,7 @@ export default function Home() {
         <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl lg:text-4xl font-bold mb-6">Ready to Experience Exceptional Eye Care?</h2>
           <p className="text-xl mb-8 text-blue-100">
-            Book your consultation today and discover why Auckland families trust City Eye Specialists for their ophthalmic care.
+            Book your consultation today and discover why patients trust City Eye Specialists for exceptional ophthalmic care across Auckland and Port Harcourt.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -434,10 +490,16 @@ export default function Home() {
               Book an Appointment
             </Link>
             <Link
+              href="tel:+2348054920595"
+              className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition-all duration-300"
+            >
+              Call Port Harcourt: +234 805 492 0595
+            </Link>
+            <Link
               href="tel:+6493076565"
               className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition-all duration-300"
             >
-              Call Now: +64 9 307 6565
+              Call Auckland: +64 9 307 6565
             </Link>
           </div>
         </div>

@@ -45,6 +45,15 @@ export default function Contact() {
       email: "howick@cityeye.co.nz",
       hours: "Monday - Friday: 8:00 AM - 5:00 PM",
       mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3193.5678!2d174.928791!3d-36.893912!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6d0d4b8f2e3f4a5b%3A0x6c7d8e9f0a1b2c3!2s10%20Wellington%20St%2C%20Howick%2C%20Auckland%202014!5e0!3m2!1sen!2snz!4v1234567890"
+    },
+    {
+      name: "City Specialist Eye Clinic & Surgery",
+      address: "Plot 133 LNG Road, Amadi-Ama Road, Nkpogu, Amadi, Port Harcourt, Rivers State, Nigeria",
+      phone: "+234 805 492 0595",
+      fax: "N/A",
+      email: "info@cityspecialisteyeclinic.com",
+      hours: "Open 24 Hours - Emergency Services Available",
+      mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3970.1234!2d7.023456!3d4.812345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1069d2f1e1f2g3h4%3A0x5i6j7k8l9m0n1o2!2sPlot%20133%20LNG%20Road%2C%20Amadi!5e0!3m2!1sen!2sng!4v1234567890"
     }
   ];
 
@@ -159,6 +168,7 @@ export default function Contact() {
                     <option value="">Select clinic location</option>
                     <option value="auckland-city">Auckland City</option>
                     <option value="howick-ormiston">Howick / Ormiston</option>
+                    <option value="port-harcourt">City Specialist Eye Clinic & Surgery (Port Harcourt)</option>
                   </select>
                 </div>
 
@@ -265,7 +275,7 @@ export default function Contact() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">Find Us</h2>
-            <p className="text-xl text-gray-600">Convenient locations across Auckland</p>
+            <p className="text-xl text-gray-600">Convenient locations across Auckland and Port Harcourt</p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-8">
@@ -312,6 +322,12 @@ export default function Contact() {
               className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition-all duration-300"
             >
               Call Howick: +64 9 534 4079
+            </a>
+            <a
+              href="tel:+2348054920595"
+              className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition-all duration-300"
+            >
+              Call Port Harcourt: +234 805 492 0595
             </a>
           </div>
         </div>
