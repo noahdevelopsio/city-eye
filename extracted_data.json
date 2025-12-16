@@ -1,0 +1,989 @@
+{
+    "/": {
+        "title": "Individually Tailored Opthalmic Care | City Eye Specialists",
+        "description": "City Eye Specialists offer the highest quality ophthalmic care for general eye conditions and specialist ophthalmic conditions. We are based in Auckland.",
+        "headings": {
+            "h1": [
+                "Homepage",
+                "Individually Tailored Ophthalmic Care"
+            ],
+            "h2": [
+                "City eye specialists",
+                "Our specialists"
+            ],
+            "h3": [
+                "Arrow"
+            ],
+            "h4": [],
+            "h5": [
+                "OUR SERVICES",
+                "OUR SPECIALISTS",
+                "CONTACT US",
+                "Affiliates"
+            ],
+            "h6": []
+        },
+        "paragraphs": [
+            "We are a practice offering the highest quality ophthalmic care for general and specialist ophthalmic conditions.You will feel that you are getting the very best of care and leading edge expertise.",
+            "OUR SERVICES",
+            "Our specialists provide care tailored to each patient in a friendly, boutique-style setting.",
+            "OUR SPECIALISTS",
+            "Areas of Expertise"
+        ],
+        "images": [
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/logo.svg",
+                "alt": "City Eye Specialists"
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/down-arrow.svg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/CityEye-0071.jpg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/down-arrow.svg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2025/02/PRINTABLE_TO_11_x_16_INCHES-9427-resized.jpg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/city_eye_specialists__0001_Layer-4-1500x800.jpg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/city_eye_specialists__0004_Layer-1-1500x800.jpg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2024/05/Southern-Cross-Affiliated-Provider-Horizontal-RGB.jpg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/06/unnamed.jpg",
+                "alt": "Oasis surgical"
+            }
+        ],
+        "links": [
+            {
+                "text": "Services",
+                "href": "https://www.cityeye.co.nz/our-services/"
+            },
+            {
+                "text": "Specialists",
+                "href": "https://www.cityeye.co.nz/our-specialists/"
+            },
+            {
+                "text": "News",
+                "href": "https://www.cityeye.co.nz/blog/"
+            },
+            {
+                "text": "Referral",
+                "href": "https://www.cityeye.co.nz/referral/"
+            },
+            {
+                "text": "Contact",
+                "href": "https://www.cityeye.co.nz/contact-us/"
+            },
+            {
+                "text": "",
+                "href": "https://www.cityeye.co.nz/"
+            },
+            {
+                "text": "",
+                "href": "#section-2"
+            },
+            {
+                "text": "OUR SERVICES",
+                "href": "https://www.cityeye.co.nz/our-services/"
+            },
+            {
+                "text": "",
+                "href": "#specialists"
+            },
+            {
+                "text": "OUR SPECIALISTS",
+                "href": "https://www.cityeye.co.nz/our-specialists/"
+            },
+            {
+                "text": "OUR SERVICES",
+                "href": "https://www.cityeye.co.nz/our-services/"
+            },
+            {
+                "text": "Cataracts",
+                "href": "https://www.cityeye.co.nz/cataract/"
+            },
+            {
+                "text": "Glaucoma",
+                "href": "https://www.cityeye.co.nz/glaucoma/"
+            },
+            {
+                "text": "Eyelid Surgery: Blepharoplasty / Blepharoptosis",
+                "href": "https://www.cityeye.co.nz/eyelid-surgery/"
+            },
+            {
+                "text": "Eyelid Surgery: Ectropion / Entropion",
+                "href": "https://www.cityeye.co.nz/eyelid-surgery-ectropion-entropion/"
+            },
+            {
+                "text": "Orbit, Eyelid & Lacrimal systems",
+                "href": "https://www.cityeye.co.nz/orbit-eyelid-lacrimal-systems/"
+            },
+            {
+                "text": "Retina",
+                "href": "https://www.cityeye.co.nz/retina/"
+            },
+            {
+                "text": "Uveitis",
+                "href": "https://www.cityeye.co.nz/uveitis/"
+            },
+            {
+                "text": "Pterygium and Pingueculum",
+                "href": "https://www.cityeye.co.nz/pterygium-and-pingueculum/"
+            },
+            {
+                "text": "Watery Eyes",
+                "href": "https://www.cityeye.co.nz/watery-eyes/"
+            },
+            {
+                "text": "Dry Eye Syndrome",
+                "href": "https://www.cityeye.co.nz/dry-eye/"
+            },
+            {
+                "text": "Blepharitis",
+                "href": "https://www.cityeye.co.nz/blepharitis/"
+            },
+            {
+                "text": "Thyroid Eye Disease",
+                "href": "https://www.cityeye.co.nz/thyroid-eye-disease/"
+            },
+            {
+                "text": "Trichiasis (misdirected eyelashes)",
+                "href": "https://www.cityeye.co.nz/trichiasis-misdirected-eyelashes/"
+            },
+            {
+                "text": "Conjunctivitis & Corneal Disease",
+                "href": "https://www.cityeye.co.nz/conjunctivitis-corneal-disease/"
+            },
+            {
+                "text": "Driver\u2019s Licence Vision Testing",
+                "href": "https://www.cityeye.co.nz/general-eye-conditions/"
+            },
+            {
+                "text": "Foreign Body Removal",
+                "href": "https://www.cityeye.co.nz/foreign-body-removal/"
+            },
+            {
+                "text": "OUR SPECIALISTS",
+                "href": "https://www.cityeye.co.nz/our-specialists/"
+            },
+            {
+                "text": "Dr Richard Hart",
+                "href": "https://www.cityeye.co.nz/dr-richard-hart/"
+            },
+            {
+                "text": "Dr Sonya Bennett",
+                "href": "https://www.cityeye.co.nz/dr-sonya-bennett/"
+            },
+            {
+                "text": "Dr Clairton Feitosa De Souza",
+                "href": "https://www.cityeye.co.nz/dr-clairton-feitosa-de-souza/"
+            },
+            {
+                "text": "CONTACT US",
+                "href": "https://www.cityeye.co.nz/contact-us/"
+            },
+            {
+                "text": "Auckland City",
+                "href": "https://www.google.com/maps?ll=-36.856563,174.766026&z=16&t=m&hl=en-US&gl=NZ&mapclient=embed&q=82+Symonds+St+Grafton+Auckland+1010"
+            },
+            {
+                "text": "info@cityeye.co.nz",
+                "href": "info@cityeye.co.nz"
+            },
+            {
+                "text": "Howick/ Ormiston",
+                "href": "https://www.google.com/maps?ll=-36.893912,174.928791&z=17&t=m&hl=en-US&gl=NZ&mapclient=embed&q=10+Wellington+St+Howick+Auckland+2014"
+            },
+            {
+                "text": "howick@cityeye.co.nz",
+                "href": "howick@cityeye.co.nz"
+            },
+            {
+                "text": "",
+                "href": "https://www.southerncross.co.nz/"
+            },
+            {
+                "text": "",
+                "href": "https://www.oasissurgical.co.nz/"
+            },
+            {
+                "text": "FutureLab Digital",
+                "href": "https://www.futurelab.digital/"
+            }
+        ]
+    },
+    "/our-services/": {
+        "title": "Our Services - City Eye Specialists",
+        "description": "We are experienced in dealing with general and specialist ophthalmic conditions. We offer a range of services to our patients.",
+        "headings": {
+            "h1": [
+                "Our Services"
+            ],
+            "h2": [],
+            "h3": [],
+            "h4": [],
+            "h5": [
+                "OUR SERVICES",
+                "OUR SPECIALISTS",
+                "CONTACT US",
+                "Affiliates"
+            ],
+            "h6": []
+        },
+        "paragraphs": [
+            "Our consulting rooms in the City, Howick and Ormiston have provision for minor surgery, including laser surgery and selected eyelid operations. Other procedures are performed atOasis Surgical(Remuera),City Eye Ormiston(Botany). The clinics are easily accessible for wheelchairs and for any patient who requires assistance with mobility.",
+            "Areas of Expertise"
+        ],
+        "images": [
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/logo.svg",
+                "alt": "City Eye Specialists"
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/down-arrow.svg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/plus.svg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/plus.svg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/plus.svg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/plus.svg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/plus.svg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/plus.svg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/plus.svg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/plus.svg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/plus.svg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/plus.svg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/plus.svg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/plus.svg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/plus.svg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/plus.svg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/plus.svg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/plus.svg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/city_eye_specialists__0003_Layer-2-1500x800.jpg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/city_eye_specialists__0002_Layer-3-1500x800.jpg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2024/05/Southern-Cross-Affiliated-Provider-Horizontal-RGB.jpg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/06/unnamed.jpg",
+                "alt": "Oasis surgical"
+            }
+        ],
+        "links": [
+            {
+                "text": "Services",
+                "href": "https://www.cityeye.co.nz/our-services/"
+            },
+            {
+                "text": "Specialists",
+                "href": "https://www.cityeye.co.nz/our-specialists/"
+            },
+            {
+                "text": "News",
+                "href": "https://www.cityeye.co.nz/blog/"
+            },
+            {
+                "text": "Referral",
+                "href": "https://www.cityeye.co.nz/referral/"
+            },
+            {
+                "text": "Contact",
+                "href": "https://www.cityeye.co.nz/contact-us/"
+            },
+            {
+                "text": "",
+                "href": "https://www.cityeye.co.nz/"
+            },
+            {
+                "text": "",
+                "href": "#services"
+            },
+            {
+                "text": "Cataract",
+                "href": "https://www.cityeye.co.nz/cataract/"
+            },
+            {
+                "text": "Conjunctivitis & Corneal Disease",
+                "href": "/conjunctivitis-corneal-disease/"
+            },
+            {
+                "text": "Orbit, Eyelid & Lacrimal systems",
+                "href": "https://www.cityeye.co.nz/orbit-eyelid-lacrimal-systems/"
+            },
+            {
+                "text": "Glaucoma",
+                "href": "https://www.cityeye.co.nz/glaucoma/"
+            },
+            {
+                "text": "Uveitis",
+                "href": "https://www.cityeye.co.nz/uveitis/"
+            },
+            {
+                "text": "Retina",
+                "href": "https://www.cityeye.co.nz/retina/"
+            },
+            {
+                "text": "Watery Eyes",
+                "href": "https://www.cityeye.co.nz/watery-eyes/"
+            },
+            {
+                "text": "Blepharitis",
+                "href": "https://www.cityeye.co.nz/blepharitis/"
+            },
+            {
+                "text": "Dry Eyes",
+                "href": "https://www.cityeye.co.nz/dry-eye/"
+            },
+            {
+                "text": "Eyelid Surgery: Blepharoplasty/Blepharoptosis",
+                "href": "https://www.cityeye.co.nz/eyelid-surgery/"
+            },
+            {
+                "text": "Eyelid Surgery: Ectropion/Entropion",
+                "href": "https://www.cityeye.co.nz/eyelid-surgery-ectropion-entropion/"
+            },
+            {
+                "text": "Pterygium and Pingueculum",
+                "href": "https://www.cityeye.co.nz/pterygium-and-pingueculum/"
+            },
+            {
+                "text": "Foreign Body Removal",
+                "href": "https://www.cityeye.co.nz/foreign-body-removal/"
+            },
+            {
+                "text": "Driver's Licence Vision Testing",
+                "href": "https://www.cityeye.co.nz/general-eye-conditions/"
+            },
+            {
+                "text": "Trichiasis",
+                "href": "https://www.cityeye.co.nz/trichiasis-misdirected-eyelashes/"
+            },
+            {
+                "text": "Thyroid Eye Disease",
+                "href": "https://www.cityeye.co.nz/thyroid-eye-disease/"
+            },
+            {
+                "text": "Oasis Surgical",
+                "href": "https://www.oasissurgical.co.nz/"
+            },
+            {
+                "text": "OUR SERVICES",
+                "href": "https://www.cityeye.co.nz/our-services/"
+            },
+            {
+                "text": "Cataracts",
+                "href": "https://www.cityeye.co.nz/cataract/"
+            },
+            {
+                "text": "Glaucoma",
+                "href": "https://www.cityeye.co.nz/glaucoma/"
+            },
+            {
+                "text": "Eyelid Surgery: Blepharoplasty / Blepharoptosis",
+                "href": "https://www.cityeye.co.nz/eyelid-surgery/"
+            },
+            {
+                "text": "Eyelid Surgery: Ectropion / Entropion",
+                "href": "https://www.cityeye.co.nz/eyelid-surgery-ectropion-entropion/"
+            },
+            {
+                "text": "Orbit, Eyelid & Lacrimal systems",
+                "href": "https://www.cityeye.co.nz/orbit-eyelid-lacrimal-systems/"
+            },
+            {
+                "text": "Retina",
+                "href": "https://www.cityeye.co.nz/retina/"
+            },
+            {
+                "text": "Uveitis",
+                "href": "https://www.cityeye.co.nz/uveitis/"
+            },
+            {
+                "text": "Pterygium and Pingueculum",
+                "href": "https://www.cityeye.co.nz/pterygium-and-pingueculum/"
+            },
+            {
+                "text": "Watery Eyes",
+                "href": "https://www.cityeye.co.nz/watery-eyes/"
+            },
+            {
+                "text": "Dry Eye Syndrome",
+                "href": "https://www.cityeye.co.nz/dry-eye/"
+            },
+            {
+                "text": "Blepharitis",
+                "href": "https://www.cityeye.co.nz/blepharitis/"
+            },
+            {
+                "text": "Thyroid Eye Disease",
+                "href": "https://www.cityeye.co.nz/thyroid-eye-disease/"
+            },
+            {
+                "text": "Trichiasis (misdirected eyelashes)",
+                "href": "https://www.cityeye.co.nz/trichiasis-misdirected-eyelashes/"
+            },
+            {
+                "text": "Conjunctivitis & Corneal Disease",
+                "href": "https://www.cityeye.co.nz/conjunctivitis-corneal-disease/"
+            },
+            {
+                "text": "Driver\u2019s Licence Vision Testing",
+                "href": "https://www.cityeye.co.nz/general-eye-conditions/"
+            },
+            {
+                "text": "Foreign Body Removal",
+                "href": "https://www.cityeye.co.nz/foreign-body-removal/"
+            },
+            {
+                "text": "OUR SPECIALISTS",
+                "href": "https://www.cityeye.co.nz/our-specialists/"
+            },
+            {
+                "text": "Dr Richard Hart",
+                "href": "https://www.cityeye.co.nz/dr-richard-hart/"
+            },
+            {
+                "text": "Dr Sonya Bennett",
+                "href": "https://www.cityeye.co.nz/dr-sonya-bennett/"
+            },
+            {
+                "text": "Dr Clairton Feitosa De Souza",
+                "href": "https://www.cityeye.co.nz/dr-clairton-feitosa-de-souza/"
+            },
+            {
+                "text": "CONTACT US",
+                "href": "https://www.cityeye.co.nz/contact-us/"
+            },
+            {
+                "text": "Auckland City",
+                "href": "https://www.google.com/maps?ll=-36.856563,174.766026&z=16&t=m&hl=en-US&gl=NZ&mapclient=embed&q=82+Symonds+St+Grafton+Auckland+1010"
+            },
+            {
+                "text": "info@cityeye.co.nz",
+                "href": "info@cityeye.co.nz"
+            },
+            {
+                "text": "Howick/ Ormiston",
+                "href": "https://www.google.com/maps?ll=-36.893912,174.928791&z=17&t=m&hl=en-US&gl=NZ&mapclient=embed&q=10+Wellington+St+Howick+Auckland+2014"
+            },
+            {
+                "text": "howick@cityeye.co.nz",
+                "href": "howick@cityeye.co.nz"
+            },
+            {
+                "text": "",
+                "href": "https://www.southerncross.co.nz/"
+            },
+            {
+                "text": "",
+                "href": "https://www.oasissurgical.co.nz/"
+            },
+            {
+                "text": "FutureLab Digital",
+                "href": "https://www.futurelab.digital/"
+            }
+        ]
+    },
+    "/our-specialists/": {
+        "title": "Our Specialists - City Eye Specialists",
+        "description": "No description",
+        "headings": {
+            "h1": [
+                "Our Specialists"
+            ],
+            "h2": [],
+            "h3": [],
+            "h4": [],
+            "h5": [
+                "OUR SERVICES",
+                "OUR SPECIALISTS",
+                "CONTACT US",
+                "Affiliates"
+            ],
+            "h6": []
+        },
+        "paragraphs": [
+            "MB ChB, Dip Obst, FRANZCO",
+            "OphthalmologistCataract SurgeonGlaucoma Specialist",
+            "+ Read more",
+            "MBChB, FRANZCO",
+            "OphthalmologistCataract SurgeonOphthalmic Plastic Surgeon",
+            "+ Read more",
+            "MD PhD CBO",
+            "OphthalmologistVitreoretinal and Cataract SurgeonMedical Retina Specialist",
+            "+ Read more",
+            "Areas of Expertise"
+        ],
+        "images": [
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/logo.svg",
+                "alt": "City Eye Specialists"
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/down-arrow.svg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2025/02/Bennett_HeadShoulders_Clearcut_Nov24.png",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2025/02/Bennett_HeadShoulders_Clearcut_Nov24-resized.png",
+                "alt": "DR RICHARD HART"
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2025/02/DeSouza_HeadShoulders_Clearcut_Nov24-resized.png",
+                "alt": "DR CLAIRTON FEITOSA DE SOUZA"
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2024/05/Southern-Cross-Affiliated-Provider-Horizontal-RGB.jpg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/06/unnamed.jpg",
+                "alt": "Oasis surgical"
+            }
+        ],
+        "links": [
+            {
+                "text": "Services",
+                "href": "https://www.cityeye.co.nz/our-services/"
+            },
+            {
+                "text": "Specialists",
+                "href": "https://www.cityeye.co.nz/our-specialists/"
+            },
+            {
+                "text": "News",
+                "href": "https://www.cityeye.co.nz/blog/"
+            },
+            {
+                "text": "Referral",
+                "href": "https://www.cityeye.co.nz/referral/"
+            },
+            {
+                "text": "Contact",
+                "href": "https://www.cityeye.co.nz/contact-us/"
+            },
+            {
+                "text": "",
+                "href": "https://www.cityeye.co.nz/"
+            },
+            {
+                "text": "",
+                "href": "#specialists"
+            },
+            {
+                "text": "+ Read more",
+                "href": "https://www.cityeye.co.nz/dr-sonya-bennett/"
+            },
+            {
+                "text": "+ Read more",
+                "href": "https://www.cityeye.co.nz/dr-richard-hart/"
+            },
+            {
+                "text": "+ Read more",
+                "href": "https://www.cityeye.co.nz/dr-clairton-feitosa-de-souza/"
+            },
+            {
+                "text": "OUR SERVICES",
+                "href": "https://www.cityeye.co.nz/our-services/"
+            },
+            {
+                "text": "Cataracts",
+                "href": "https://www.cityeye.co.nz/cataract/"
+            },
+            {
+                "text": "Glaucoma",
+                "href": "https://www.cityeye.co.nz/glaucoma/"
+            },
+            {
+                "text": "Eyelid Surgery: Blepharoplasty / Blepharoptosis",
+                "href": "https://www.cityeye.co.nz/eyelid-surgery/"
+            },
+            {
+                "text": "Eyelid Surgery: Ectropion / Entropion",
+                "href": "https://www.cityeye.co.nz/eyelid-surgery-ectropion-entropion/"
+            },
+            {
+                "text": "Orbit, Eyelid & Lacrimal systems",
+                "href": "https://www.cityeye.co.nz/orbit-eyelid-lacrimal-systems/"
+            },
+            {
+                "text": "Retina",
+                "href": "https://www.cityeye.co.nz/retina/"
+            },
+            {
+                "text": "Uveitis",
+                "href": "https://www.cityeye.co.nz/uveitis/"
+            },
+            {
+                "text": "Pterygium and Pingueculum",
+                "href": "https://www.cityeye.co.nz/pterygium-and-pingueculum/"
+            },
+            {
+                "text": "Watery Eyes",
+                "href": "https://www.cityeye.co.nz/watery-eyes/"
+            },
+            {
+                "text": "Dry Eye Syndrome",
+                "href": "https://www.cityeye.co.nz/dry-eye/"
+            },
+            {
+                "text": "Blepharitis",
+                "href": "https://www.cityeye.co.nz/blepharitis/"
+            },
+            {
+                "text": "Thyroid Eye Disease",
+                "href": "https://www.cityeye.co.nz/thyroid-eye-disease/"
+            },
+            {
+                "text": "Trichiasis (misdirected eyelashes)",
+                "href": "https://www.cityeye.co.nz/trichiasis-misdirected-eyelashes/"
+            },
+            {
+                "text": "Conjunctivitis & Corneal Disease",
+                "href": "https://www.cityeye.co.nz/conjunctivitis-corneal-disease/"
+            },
+            {
+                "text": "Driver\u2019s Licence Vision Testing",
+                "href": "https://www.cityeye.co.nz/general-eye-conditions/"
+            },
+            {
+                "text": "Foreign Body Removal",
+                "href": "https://www.cityeye.co.nz/foreign-body-removal/"
+            },
+            {
+                "text": "OUR SPECIALISTS",
+                "href": "https://www.cityeye.co.nz/our-specialists/"
+            },
+            {
+                "text": "Dr Richard Hart",
+                "href": "https://www.cityeye.co.nz/dr-richard-hart/"
+            },
+            {
+                "text": "Dr Sonya Bennett",
+                "href": "https://www.cityeye.co.nz/dr-sonya-bennett/"
+            },
+            {
+                "text": "Dr Clairton Feitosa De Souza",
+                "href": "https://www.cityeye.co.nz/dr-clairton-feitosa-de-souza/"
+            },
+            {
+                "text": "CONTACT US",
+                "href": "https://www.cityeye.co.nz/contact-us/"
+            },
+            {
+                "text": "Auckland City",
+                "href": "https://www.google.com/maps?ll=-36.856563,174.766026&z=16&t=m&hl=en-US&gl=NZ&mapclient=embed&q=82+Symonds+St+Grafton+Auckland+1010"
+            },
+            {
+                "text": "info@cityeye.co.nz",
+                "href": "info@cityeye.co.nz"
+            },
+            {
+                "text": "Howick/ Ormiston",
+                "href": "https://www.google.com/maps?ll=-36.893912,174.928791&z=17&t=m&hl=en-US&gl=NZ&mapclient=embed&q=10+Wellington+St+Howick+Auckland+2014"
+            },
+            {
+                "text": "howick@cityeye.co.nz",
+                "href": "howick@cityeye.co.nz"
+            },
+            {
+                "text": "",
+                "href": "https://www.southerncross.co.nz/"
+            },
+            {
+                "text": "",
+                "href": "https://www.oasissurgical.co.nz/"
+            },
+            {
+                "text": "FutureLab Digital",
+                "href": "https://www.futurelab.digital/"
+            }
+        ]
+    },
+    "/contact-us/": {
+        "title": "Contact Us - City Eye Specialists",
+        "description": "No description",
+        "headings": {
+            "h1": [
+                "Contact Us"
+            ],
+            "h2": [],
+            "h3": [],
+            "h4": [],
+            "h5": [
+                "OUR SERVICES",
+                "OUR SPECIALISTS",
+                "CONTACT US",
+                "Affiliates"
+            ],
+            "h6": []
+        },
+        "paragraphs": [
+            "Tel +64 9 307 6565Fax +64 9 915 0119info@cityeye.co.nz",
+            "Level 6, 82 Symonds Street,Auckland City 1010.",
+            "PO Box 1083 Shortland St,Auckland 1140.",
+            "Tel +64 9 5344079Fax +64 9 5344078howick@cityeye.co.nz",
+            "2/10 Wellington Street,Howick, Auckland 2014",
+            "Tel +64 9 5344079Fax +64 9 5344078howick@cityeye.co.nz",
+            "211 Ormiston Road,Flat Bush, Auckland 2019",
+            "Areas of Expertise"
+        ],
+        "images": [
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/logo.svg",
+                "alt": "City Eye Specialists"
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/down-arrow.svg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/city_eye_specialists__0001_Layer-4-1500x800.jpg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/05/city_eye_specialists__0000_Layer-5-1500x800.jpg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2024/05/Southern-Cross-Affiliated-Provider-Horizontal-RGB.jpg",
+                "alt": ""
+            },
+            {
+                "src": "https://fl-cityeye-media.s3.amazonaws.com/uploads/2017/06/unnamed.jpg",
+                "alt": "Oasis surgical"
+            }
+        ],
+        "links": [
+            {
+                "text": "Services",
+                "href": "https://www.cityeye.co.nz/our-services/"
+            },
+            {
+                "text": "Specialists",
+                "href": "https://www.cityeye.co.nz/our-specialists/"
+            },
+            {
+                "text": "News",
+                "href": "https://www.cityeye.co.nz/blog/"
+            },
+            {
+                "text": "Referral",
+                "href": "https://www.cityeye.co.nz/referral/"
+            },
+            {
+                "text": "Contact",
+                "href": "https://www.cityeye.co.nz/contact-us/"
+            },
+            {
+                "text": "",
+                "href": "https://www.cityeye.co.nz/"
+            },
+            {
+                "text": "",
+                "href": "#contact"
+            },
+            {
+                "text": "info@cityeye.co.nz",
+                "href": "mailto:info@cityeye.co.nz"
+            },
+            {
+                "text": "howick@cityeye.co.nz",
+                "href": "mailto:howick@cityeye.co.nz"
+            },
+            {
+                "text": "howick@cityeye.co.nz",
+                "href": "mailto:howick@cityeye.co.nz"
+            },
+            {
+                "text": "OUR SERVICES",
+                "href": "https://www.cityeye.co.nz/our-services/"
+            },
+            {
+                "text": "Cataracts",
+                "href": "https://www.cityeye.co.nz/cataract/"
+            },
+            {
+                "text": "Glaucoma",
+                "href": "https://www.cityeye.co.nz/glaucoma/"
+            },
+            {
+                "text": "Eyelid Surgery: Blepharoplasty / Blepharoptosis",
+                "href": "https://www.cityeye.co.nz/eyelid-surgery/"
+            },
+            {
+                "text": "Eyelid Surgery: Ectropion / Entropion",
+                "href": "https://www.cityeye.co.nz/eyelid-surgery-ectropion-entropion/"
+            },
+            {
+                "text": "Orbit, Eyelid & Lacrimal systems",
+                "href": "https://www.cityeye.co.nz/orbit-eyelid-lacrimal-systems/"
+            },
+            {
+                "text": "Retina",
+                "href": "https://www.cityeye.co.nz/retina/"
+            },
+            {
+                "text": "Uveitis",
+                "href": "https://www.cityeye.co.nz/uveitis/"
+            },
+            {
+                "text": "Pterygium and Pingueculum",
+                "href": "https://www.cityeye.co.nz/pterygium-and-pingueculum/"
+            },
+            {
+                "text": "Watery Eyes",
+                "href": "https://www.cityeye.co.nz/watery-eyes/"
+            },
+            {
+                "text": "Dry Eye Syndrome",
+                "href": "https://www.cityeye.co.nz/dry-eye/"
+            },
+            {
+                "text": "Blepharitis",
+                "href": "https://www.cityeye.co.nz/blepharitis/"
+            },
+            {
+                "text": "Thyroid Eye Disease",
+                "href": "https://www.cityeye.co.nz/thyroid-eye-disease/"
+            },
+            {
+                "text": "Trichiasis (misdirected eyelashes)",
+                "href": "https://www.cityeye.co.nz/trichiasis-misdirected-eyelashes/"
+            },
+            {
+                "text": "Conjunctivitis & Corneal Disease",
+                "href": "https://www.cityeye.co.nz/conjunctivitis-corneal-disease/"
+            },
+            {
+                "text": "Driver\u2019s Licence Vision Testing",
+                "href": "https://www.cityeye.co.nz/general-eye-conditions/"
+            },
+            {
+                "text": "Foreign Body Removal",
+                "href": "https://www.cityeye.co.nz/foreign-body-removal/"
+            },
+            {
+                "text": "OUR SPECIALISTS",
+                "href": "https://www.cityeye.co.nz/our-specialists/"
+            },
+            {
+                "text": "Dr Richard Hart",
+                "href": "https://www.cityeye.co.nz/dr-richard-hart/"
+            },
+            {
+                "text": "Dr Sonya Bennett",
+                "href": "https://www.cityeye.co.nz/dr-sonya-bennett/"
+            },
+            {
+                "text": "Dr Clairton Feitosa De Souza",
+                "href": "https://www.cityeye.co.nz/dr-clairton-feitosa-de-souza/"
+            },
+            {
+                "text": "CONTACT US",
+                "href": "https://www.cityeye.co.nz/contact-us/"
+            },
+            {
+                "text": "Auckland City",
+                "href": "https://www.google.com/maps?ll=-36.856563,174.766026&z=16&t=m&hl=en-US&gl=NZ&mapclient=embed&q=82+Symonds+St+Grafton+Auckland+1010"
+            },
+            {
+                "text": "info@cityeye.co.nz",
+                "href": "info@cityeye.co.nz"
+            },
+            {
+                "text": "Howick/ Ormiston",
+                "href": "https://www.google.com/maps?ll=-36.893912,174.928791&z=17&t=m&hl=en-US&gl=NZ&mapclient=embed&q=10+Wellington+St+Howick+Auckland+2014"
+            },
+            {
+                "text": "howick@cityeye.co.nz",
+                "href": "howick@cityeye.co.nz"
+            },
+            {
+                "text": "",
+                "href": "https://www.southerncross.co.nz/"
+            },
+            {
+                "text": "",
+                "href": "https://www.oasissurgical.co.nz/"
+            },
+            {
+                "text": "FutureLab Digital",
+                "href": "https://www.futurelab.digital/"
+            }
+        ]
+    }
+}
